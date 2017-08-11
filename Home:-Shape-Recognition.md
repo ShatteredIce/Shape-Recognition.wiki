@@ -5,6 +5,6 @@ Examples:
 
 ![](http://i.imgur.com/WIbSvcI.png)
 
-![](http://imgur.com/axiWY0V)
+![](http://i.imgur.com/axiWY0V.png)
 
-![](http://imgur.com/JDGfpnk)
+![](http://i.imgur.com/JDGfpnk.png)
