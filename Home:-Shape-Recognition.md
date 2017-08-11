@@ -7,7 +7,7 @@ Examples:
 
 ![](http://i.imgur.com/JDGfpnk.png)
 
-![] (http://imgur.com/30sEqUF.png)
+![](http://imgur.com/30sEqUF.png)
 
 ![](http://i.imgur.com/axiWY0V.png)
 
