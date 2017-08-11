@@ -3,7 +3,7 @@ Currently, the program loads an image and tries to identify simple polygons in t
 
 Examples:
 
-![](http://imgur.com/WIbSvcI)
+![](http://i.imgur.com/WIbSvcI.png)
 
 ![](http://imgur.com/axiWY0V)
 
